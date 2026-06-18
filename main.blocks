@@ -1,0 +1,19 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="vQv,Iq~^;-E:(+/Wb_49" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id=".$-d2gmx|IB,vg`UK!Dr"><field name="LEDS">`
+        . . # . . 
+        . # . # . 
+        # . # . # 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="0X9OEP/tU[~.tr.LN|O$"><value name="pause"><shadow type="timePicker" id="ucBvQ^N=nDmE,kYf0aJG"><field name="ms">100</field></shadow></value></block></next></block></statement></block><block type="device_button_event" id="OF-05dm9j{n`I-OXPA`$" x="241" y="-7"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="device_show_leds" id="2~m}+e9~Xu)P.pEEFHY5"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_pause" id="%f,/pLgV9oW+^{XznZ3Q"><value name="pause"><shadow type="timePicker" id="j^c1fU@6/PS-gImgj[3I"><field name="ms">100</field></shadow></value></block></next></block></statement></block><block type="device_forever" id="1;IHfT~LGxAgKzDWwcAk" x="712" y="4"></block><block type="device_button_event" id="x!?JZo#cW6X0BA2+%/fb" x="134" y="392"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="device_show_leds" id="(SUaI%1SSmd=l?D57C/%"><field name="LEDS">`
+        . # # # . 
+        # . . . # 
+        . # . # . 
+        . . # . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="62+pFOtZC4{mJv(0I@n]"><value name="pause"><shadow type="timePicker" id="w72YUj+}VYkuTjQmPl?r"><field name="ms">100</field></shadow></value></block></next></block></statement></block></xml>
